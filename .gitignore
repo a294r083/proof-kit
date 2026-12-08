@@ -1,0 +1,3 @@
+# Your filled pages, cards and saved output. Never publish these.
+local/
+.DS_Store
