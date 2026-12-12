@@ -92,7 +92,7 @@ Write this as a card for your own services before you run it. The steps below ar
 ## From the first run
 
 - **One password had characters that can't be told apart on paper.** It was replaced with one that has none, written down, and typed from paper again.
-- **A loop turned up.** The mailbox recovered through an address on the owner's own domain, and the domain's account recovered through that mailbox. One login was the key to both. A separate recovery mailbox at a different provider broke the loop.
+- **A loop turned up.** The mailbox recovered through an address on a domain the owner controls, and that domain's account recovered through that mailbox. One login was the key to both. A separate recovery mailbox at a different provider broke the loop.
 - **A login address had changed after printing.** The sheet named the old one. It is on the list for the reprint.
 - **The sheet held no SSH key, and that was kept so on purpose.** The sheet already unlocks the password manager, which holds the key. In the case where only paper is left, the servers are gone anyway, so the paper route goes straight to the off-site storage.
 - **The password-manager lines are still untested.** Step 6 is the reason. This page says "partly" until someone has run it.
